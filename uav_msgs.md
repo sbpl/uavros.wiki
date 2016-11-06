@@ -1,0 +1,1 @@
+This contains a set of custom msgs that are sent between uav_local_planner and uav_state publisher
