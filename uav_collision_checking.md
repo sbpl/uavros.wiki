@@ -1,0 +1,1 @@
+(Unused) Is supposed to perform collision checking of uav with respect to collision map. Is not being used and has not been tested
