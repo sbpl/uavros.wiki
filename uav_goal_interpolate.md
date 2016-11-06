@@ -1,0 +1,1 @@
+Given goal message, generates interpolated sequence of points between robot pose and goal
