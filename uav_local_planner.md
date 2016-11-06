@@ -50,10 +50,10 @@ Required by UAVLocalPlanner:
 
 Subscribed to by UAVLocalPlanner:
 
-* `"path"` (nav_msgs/Path)
-* `"goal"` (geometry_msgs/PoseStamped)
-* `"uav_state"` (nav_msgs/Odometry)
-* `"flight_mode_request"` (uav_msgs/FlightModeRequest)
+* `path` (nav_msgs/Path)
+* `goal` (geometry_msgs/PoseStamped)
+* `uav_state` (nav_msgs/Odometry)
+* `flight_mode_request` (uav_msgs/FlightModeRequest)
 
 ### Advertised Topics
 
@@ -71,11 +71,11 @@ Subscribed to by UAVLocalPlanner:
 
 #### Advertised by UAVLocalPlanner:
 
-* `"controller/next_waypoint"` (visualization_msgs/Marker)
-* `"controller_cmd"` (uav_msgs/ControllerCommand)
-* `"RPYT_cmd"` (uav_msgs/ControllerCommand)
-* `"goal"` (geometry_msgs/PoseStamped)
-* `"flight_mode_status"` (uav_msgs/FlightModeStatus)
+* `controller/next_waypoint` (visualization_msgs/Marker)
+* `controller_cmd` (uav_msgs/ControllerCommand)
+* `RPYT_cmd` (uav_msgs/ControllerCommand)
+* `goal` (geometry_msgs/PoseStamped)
+* `flight_mode_status` (uav_msgs/FlightModeStatus)
 
 #### Dynamic Reconfigure Parameters
 
